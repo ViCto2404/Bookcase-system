@@ -1,0 +1,9 @@
+[
+    {
+        "user_id": "1",
+        "name": "Victor",
+        "borrowed books": [
+            "1"
+        ]
+    }
+]

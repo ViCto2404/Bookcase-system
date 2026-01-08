@@ -1,0 +1,8 @@
+[
+    {
+        "isbn": "1",
+        "title": "harry potter",
+        "author": "victor",
+        "is_available": false
+    }
+]
